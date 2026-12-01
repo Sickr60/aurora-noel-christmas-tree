@@ -34,6 +34,13 @@ node serve.mjs --no-open
 
 > 不要直接双击 `index.html`。浏览器会把 `file://` 下的 ES Module 拦住，页面白屏。必须走本地 HTTP 服务。
 
+### 部署到网上（可选）
+
+仓库带了 GitHub Pages 自动部署（`.github/workflows/pages.yml`）。在仓库 **Settings → Pages** 里把 Source 选成 **GitHub Actions**，之后每次推送到 `main` 都会自动上线，地址形如
+`https://<你的用户名>.github.io/aurora-noel-christmas-tree/`。
+
+页面用的是相对路径，放在子路径下也能正常跑；摄像头手势在 HTTPS 下可用。
+
 ## 手势怎么玩
 
 1. 点右下角「手势控制」，允许浏览器使用摄像头
